@@ -1,0 +1,369 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(7, auto);
+  gap: 0;
+  grid-template-areas: "iphone iphone chemical-Labs chemical-Labs" "iphone iphone chemical-Labs chemical-Labs" "keyboard imac imac-content icloud" "keyboard imac imac-content icloud" "games our-brand our-brand icloud" "games our-brand our-brand icloud" "twitter p p2 p2";
+}
+
+.content {
+  padding: 20px;
+}
+
+.content h3 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-family: Arvo, sans-serif;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 400;
+}
+
+.content p {
+  font-size: 14px;
+  color: #555;
+}
+
+.small-title {
+  font-family: Montserrat, sans-serif;
+  color: #9fa3a7;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+button {
+  background: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #eee;
+}
+
+.iphone {
+  grid-area: iphone;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.iphone h3 {
+  width: 55%;
+  margin: auto;
+}
+
+.iphone p {
+  width: 55%;
+  margin: auto;
+}
+
+.iphone .image {
+  margin-top: 40px;
+}
+
+.chemical-Labs {
+  grid-area: chemical-Labs;
+  background: #f7f8f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.chemical-Labs h1 {
+  width: 40%;
+  margin: auto;
+  text-align: center;
+  font-family: Arvo, sans-serif;
+  font-weight: 400;
+}
+
+.chemical-Labs a {
+  color: #27b9c2;
+}
+
+.keyboard {
+  grid-area: keyboard;
+  background: #f05638;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.keyboard .image {
+  margin-top: 60px;
+}
+
+.keyboard h3 {
+  font-weight: 600;
+  width: 60%;
+  margin: auto;
+}
+
+.keyboard button {
+  margin-bottom: 40px;
+  margin-top: 20px;
+}
+
+.imac-content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: end;
+  width: 60%;
+  margin: auto;
+}
+
+.imac-content h3 {
+  font-family: Arvo, sans-serif;
+}
+
+.imac {
+  width: 30%;
+  margin-left: 50px;
+  margin-top: 50px;
+}
+
+
+
+.block1 p {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.block1 h3 {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.block1 img {
+  width: 230px;
+  display: block;
+}
+
+.block2 {
+  color: #9fa3a7;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.block2 p {
+  width: 200%;
+  margin: auto;
+}
+
+.block2 a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #007bff;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  width: 200%
+}
+
+.block2 a:hover {
+  text-decoration: underline;
+}
+
+
+.icloud {
+  grid-area: icloud;
+  background: #8f76bc;
+  color: #fff;
+  text-align: center;
+}
+
+.icloud h3 {
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.icloud p {
+  color: white;
+  width: 75%;
+  margin: auto;
+}
+
+.icloud .image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 70px;
+}
+
+.icloud button {
+  margin-top: 20px;
+  background-color: #ffc80a;
+}
+
+.icloud button:hover {
+  background-color: #e9c132;
+}
+
+.our-brand {
+  grid-area: our-brand;
+  background: #93b6b7;
+  color: #fff;
+  text-align: center;
+}
+
+.our-brand h3 {
+  font-weight: bold;
+  width: 40%;
+  margin: auto;
+}
+
+.our-brand .image {
+  display: flex;
+  align-items: center;
+}
+
+.our-brand img {
+  width: 600px;
+}
+
+.games {
+  grid-area: games;
+  background: #f7f8f9;
+  text-align: center;
+  padding-top: 30px;
+  text-align: center;
+}
+
+.games .image {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-left: 50px;
+}
+
+.games .content h3 {
+  text-align: center;
+  width: 56%;
+  margin-left: 70px;
+  margin-bottom: 35px;
+}
+
+.games .content a {
+  text-decoration: none;
+  color: #27b9c2;
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+}
+
+.twitter {
+  grid-area: twitter;
+  background: #38d5f4;
+  color: #fff;
+  text-align: center;
+}
+
+.twitter h3 {
+  width: 50%;
+  margin: auto;
+}
+
+.twitter .image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 70px;
+}
+
+.p {
+  grid-area: p;
+  background: #f7f8f9;
+  text-align: center;
+  display: flex;
+  align-items: center;
+}
+
+.p2 {
+  grid-area: p2;
+  background: #2c2c2c;
+  color: #fff;
+  align-items: center;
+  display: flex;
+}
+
+.p2 h3 {
+  width: 60%;
+  margin: auto;
+}
+
+
+
+@media screen and (max-width: 479px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .iphone {
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  .imac {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .our-brand img {
+
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    padding-right: 20px;
+
+  }
+
+  .p2 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .p2 h3 {
+    width: 100%;
+    text-align: center;
+    margin-left: 10px;
+  }
+
+  .p2 img {
+    width: 80%;
+    text-align: center;
+    height: 20%;
+  }
+}
